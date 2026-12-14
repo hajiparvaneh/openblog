@@ -14,10 +14,10 @@
     "astro": "^6.0.4",
     "gray-matter": "^4.0.3",
     "marked": "^17.0.4",
-    "shiki": "^4.6.0"
+    "shiki": "^4.6.1"
   },
   "devDependencies": {
-    "@astrojs/check": "^0.9.7",
+    "@astrojs/check": "^0.9.12",
     "@types/node": "^25.5.0",
     "typescript": "^5.9.3"
   }
